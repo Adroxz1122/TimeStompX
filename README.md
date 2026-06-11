@@ -50,7 +50,7 @@ This tool reads those timestamps from a target file using `GetFileTime()` and wr
 ## Usage
 
 ```
-TimeStomper.exe <source.exe> <target.exe>
+TimeStompX.exe <source.exe> <target.exe>
 ```
 
 | Argument | Description |
@@ -60,7 +60,7 @@ TimeStomper.exe <source.exe> <target.exe>
 
 **Example**
 ```
-TimeStomper.exe malicious.exe legitimate.exe
+TimeStompX.exe malicious.exe legitimate.exe
 ```
 
 ---
@@ -71,12 +71,12 @@ Requires MinGW or MSVC on Windows.
 
 **MinGW**
 ```
-gcc TimeStomper.c -o TimeStomper.exe -lkernel32
+gcc TimeStompX.c -o TimeStompX.exe -lkernel32
 ```
 
 **MSVC**
 ```
-cl TimeStomper.c
+cl TimeStompX.c
 ```
 
 ---
